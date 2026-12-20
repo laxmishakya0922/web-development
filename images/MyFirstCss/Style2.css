@@ -1,0 +1,128 @@
+/* MAIN PAGE BACKGROUND */
+
+body {
+    margin: 0;
+
+    background-color: #F5F7FA;
+
+    color: #1F2937;
+    margin: 20px;
+}
+
+
+/* HEADER */
+
+.header {
+    background-color: #FFFFFF;
+
+    text-align: center;
+
+    background-color: cyan;
+    border: #1F2937;
+}
+
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: #172554;
+
+    text-align: center;
+
+}
+
+.navbar a {
+    color: #FFFFFF;
+
+    text-decoration: none;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    background-image:
+        linear-gradient(
+            rgba(15, 23, 42, 0.65),
+            rgba(15, 23, 42, 0.65)
+        ),
+        url("../coding\ image.jpg");
+
+    background-repeat: no-repeat;
+
+    background-position: center;
+
+    background-size: cover;
+
+    color: #FFFFFF;
+
+    text-align: center;
+    height: 500px;
+}
+
+
+/* HERO CONTENT */
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.15);
+}
+
+
+/* HERO BUTTON */
+
+.hero-button {
+    background-color: #2563EB;
+
+    color: #FFFFFF;
+
+    text-decoration: none;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: #FFFFFF;
+
+    text-align: center;
+}
+
+
+/* FACILITIES SECTION */
+
+.facilities {
+    background: linear-gradient(
+        135deg,
+        #EFF6FF,
+        #DBEAFE
+    );
+
+    text-align: center;
+}
+
+
+/* FACILITY CARD */
+
+.facility-card {
+    background-color: #FFFFFF;
+}
+
+
+/* NOTICE */
+
+.notice {
+    background-color: #FEF3C7;
+
+    color: #92400E;
+}
+
+
+/* FOOTER */
+
+footer {
+    background-color: #172554;
+
+    color: #FFFFFF;
+
+    text-align: center;
+}
