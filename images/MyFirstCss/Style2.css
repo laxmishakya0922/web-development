@@ -46,7 +46,7 @@ body {
             rgba(15, 23, 42, 0.65),
             rgba(15, 23, 42, 0.65)
         ),
-        url("../coding\ image.jpg");
+        url("../download1.jpg");
 
     background-repeat: no-repeat;
 
@@ -57,7 +57,7 @@ body {
     color: #FFFFFF;
 
     text-align: center;
-    height: 500px;
+    
 }
 
 
@@ -125,4 +125,14 @@ footer {
     color: #FFFFFF;
 
     text-align: center;
+}
+
+
+.card{
+
+    background-color: bisque;
+    height: 200px;
+    color: black;
+    border-radius: 15px;
+    border-color: blanchedalmond;
 }
